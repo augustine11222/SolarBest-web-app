@@ -1,0 +1,13 @@
+
+> solarbest-energy@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.23
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.193:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 8.8s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1562ms (260 modules)

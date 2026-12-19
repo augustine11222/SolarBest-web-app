@@ -1,0 +1,201 @@
+
+> solarbest-energy@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.23
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.10.108:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 13.7s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 1731ms (260 modules)
+ ○ Compiling /vendor/onboarding ...
+ ✓ Compiled /vendor/onboarding in 9.3s (623 modules)
+ GET /vendor/onboarding 200 in 6028ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 8.6s (778 modules)
+ GET /api/auth/session 200 in 15199ms
+ GET /api/auth/session 200 in 371ms
+ ○ Compiling /api/vendor/onboarding ...
+ ✓ Compiled /api/vendor/onboarding in 7.5s (799 modules)
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."userId", "public"."VendorProfile"."businessName", "public"."VendorProfile"."description", "public"."VendorProfile"."status", "public"."VendorProfile"."createdAt", "public"."VendorProfile"."updatedAt" FROM "public"."VendorProfile" WHERE ("public"."VendorProfile"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."userId", "public"."VendorProfile"."businessName", "public"."VendorProfile"."description", "public"."VendorProfile"."status", "public"."VendorProfile"."createdAt", "public"."VendorProfile"."updatedAt" FROM "public"."VendorProfile" WHERE ("public"."VendorProfile"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/vendor/onboarding 200 in 9043ms
+ GET /vendor/onboarding 200 in 520ms
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."userId", "public"."VendorProfile"."businessName", "public"."VendorProfile"."description", "public"."VendorProfile"."status", "public"."VendorProfile"."createdAt", "public"."VendorProfile"."updatedAt" FROM "public"."VendorProfile" WHERE ("public"."VendorProfile"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."userId", "public"."VendorProfile"."businessName", "public"."VendorProfile"."description", "public"."VendorProfile"."status", "public"."VendorProfile"."createdAt", "public"."VendorProfile"."updatedAt" FROM "public"."VendorProfile" WHERE ("public"."VendorProfile"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ GET /api/vendor/onboarding 200 in 334ms
+ ✓ Compiled in 2.5s (252 modules)
+ GET /vendor/onboarding 200 in 447ms
+ GET /api/auth/csrf 200 in 160ms
+ POST /api/auth/signout 200 in 99ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.3s (817 modules)
+prisma:query SELECT 1
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) ORDER BY "public"."Product"."createdAt" DESC LIMIT $3 OFFSET $4
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) OFFSET $3) AS "sub"
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."InstallerProfile"."id" FROM "public"."InstallerProfile" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT "public"."InstallerProfile"."id", "public"."InstallerProfile"."userId", "public"."InstallerProfile"."phone", "public"."InstallerProfile"."licenseNumber", "public"."InstallerProfile"."addressLine1", "public"."InstallerProfile"."addressCity", "public"."InstallerProfile"."addressState", "public"."InstallerProfile"."certifications", "public"."InstallerProfile"."certificationVerified", "public"."InstallerProfile"."addressVerified", "public"."InstallerProfile"."onboardingComplete", "public"."InstallerProfile"."ratings", "public"."InstallerProfile"."completedJobs", "public"."InstallerProfile"."availability", "public"."InstallerProfile"."currentLatitude", "public"."InstallerProfile"."currentLongitude", "public"."InstallerProfile"."serviceRadiusKm", "public"."InstallerProfile"."createdAt", "public"."InstallerProfile"."updatedAt" FROM "public"."InstallerProfile" WHERE 1=1 ORDER BY "public"."InstallerProfile"."ratings" DESC LIMIT $1 OFFSET $2
+prisma:query SELECT "public"."User"."id", "public"."User"."name", "public"."User"."email", "public"."User"."phone", "public"."User"."avatarUrl" FROM "public"."User" WHERE "public"."User"."id" IN ($1,$2) OFFSET $3
+ GET / 200 in 11463ms
+ GET /api/auth/session 200 in 364ms
+ GET /api/auth/session 200 in 181ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 13s (843 modules)
+ GET /register 200 in 14197ms
+ GET /register 200 in 296ms
+ GET /register 200 in 841ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 2.5s (581 modules)
+ GET /api/auth/session 200 in 3818ms
+prisma:query SELECT 1
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) ORDER BY "public"."Product"."createdAt" DESC LIMIT $3 OFFSET $4
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+ GET /api/auth/session 200 in 1357ms
+prisma:query SELECT "public"."InstallerProfile"."id", "public"."InstallerProfile"."userId", "public"."InstallerProfile"."phone", "public"."InstallerProfile"."licenseNumber", "public"."InstallerProfile"."addressLine1", "public"."InstallerProfile"."addressCity", "public"."InstallerProfile"."addressState", "public"."InstallerProfile"."certifications", "public"."InstallerProfile"."certificationVerified", "public"."InstallerProfile"."addressVerified", "public"."InstallerProfile"."onboardingComplete", "public"."InstallerProfile"."ratings", "public"."InstallerProfile"."completedJobs", "public"."InstallerProfile"."availability", "public"."InstallerProfile"."currentLatitude", "public"."InstallerProfile"."currentLongitude", "public"."InstallerProfile"."serviceRadiusKm", "public"."InstallerProfile"."createdAt", "public"."InstallerProfile"."updatedAt" FROM "public"."InstallerProfile" WHERE 1=1 ORDER BY "public"."InstallerProfile"."ratings" DESC LIMIT $1 OFFSET $2
+prisma:query SELECT 1
+prisma:query SELECT "public"."User"."id", "public"."User"."name", "public"."User"."email", "public"."User"."phone", "public"."User"."avatarUrl" FROM "public"."User" WHERE "public"."User"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."InstallerProfile"."id" FROM "public"."InstallerProfile" WHERE 1=1 OFFSET $1) AS "sub"
+ GET / 200 in 1613ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 6.3s (850 modules)
+ GET /login 200 in 7288ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 3.4s (586 modules)
+ GET /api/auth/providers 200 in 5357ms
+ GET /api/auth/csrf 200 in 480ms
+prisma:query SELECT 1
+prisma:query SELECT "public"."User"."id", "public"."User"."role"::text, "public"."User"."email", "public"."User"."phone", "public"."User"."passwordHash", "public"."User"."name", "public"."User"."avatarUrl", "public"."User"."emailVerified", "public"."User"."phoneVerified", "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ POST /api/auth/callback/credentials? 200 in 1510ms
+ GET /api/auth/session 200 in 165ms
+ GET /api/auth/session 200 in 196ms
+ ○ Compiling /api/onboarding/status ...
+ ✓ Compiled /api/onboarding/status in 4.2s (858 modules)
+ GET /api/onboarding/status 200 in 4602ms
+ GET /api/auth/session 200 in 4497ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 7.3s (876 modules)
+ GET /api/auth/providers 200 in 4164ms
+prisma:query SELECT 1
+prisma:query SELECT 1
+prisma:query SELECT "public"."Order"."id", "public"."Order"."userId", "public"."Order"."paymentStatus"::text, "public"."Order"."deliveryStatus"::text, "public"."Order"."trackingStatus"::text, "public"."Order"."installerTrackingId", "public"."Order"."subtotalMinor", "public"."Order"."feesMinor", "public"."Order"."discountMinor", "public"."Order"."totalMinor", "public"."Order"."currency", "public"."Order"."createdAt", "public"."Order"."updatedAt" FROM "public"."Order" WHERE "public"."Order"."userId" = $1 ORDER BY "public"."Order"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Warranty"."id" FROM "public"."Warranty" WHERE ("public"."Warranty"."userId" = $1 AND "public"."Warranty"."claimStatus" = $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."installerId", "public"."Booking"."customerId", "public"."Booking"."orderId", "public"."Booking"."scheduledDate", "public"."Booking"."servicePrice", "public"."Booking"."status"::text, "public"."Booking"."notes", "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE ("public"."Booking"."customerId" = $1 AND "public"."Booking"."status" IN (CAST($2::text AS "public"."BookingStatus"),CAST($3::text AS "public"."BookingStatus"),CAST($4::text AS "public"."BookingStatus"))) ORDER BY "public"."Booking"."scheduledDate" ASC LIMIT $5 OFFSET $6
+ GET /api/auth/csrf 200 in 158ms
+ GET /dashboard 200 in 9198ms
+prisma:query SELECT "public"."User"."id", "public"."User"."role"::text, "public"."User"."email", "public"."User"."phone", "public"."User"."passwordHash", "public"."User"."name", "public"."User"."avatarUrl", "public"."User"."emailVerified", "public"."User"."phoneVerified", "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Order"."id", "public"."Order"."userId", "public"."Order"."paymentStatus"::text, "public"."Order"."deliveryStatus"::text, "public"."Order"."trackingStatus"::text, "public"."Order"."installerTrackingId", "public"."Order"."subtotalMinor", "public"."Order"."feesMinor", "public"."Order"."discountMinor", "public"."Order"."totalMinor", "public"."Order"."currency", "public"."Order"."createdAt", "public"."Order"."updatedAt" FROM "public"."Order" WHERE "public"."Order"."userId" = $1 ORDER BY "public"."Order"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Warranty"."id" FROM "public"."Warranty" WHERE ("public"."Warranty"."userId" = $1 AND "public"."Warranty"."claimStatus" = $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."installerId", "public"."Booking"."customerId", "public"."Booking"."orderId", "public"."Booking"."scheduledDate", "public"."Booking"."servicePrice", "public"."Booking"."status"::text, "public"."Booking"."notes", "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE ("public"."Booking"."customerId" = $1 AND "public"."Booking"."status" IN (CAST($2::text AS "public"."BookingStatus"),CAST($3::text AS "public"."BookingStatus"),CAST($4::text AS "public"."BookingStatus"))) ORDER BY "public"."Booking"."scheduledDate" ASC LIMIT $5 OFFSET $6
+ POST /api/auth/callback/credentials? 200 in 1436ms
+ GET /dashboard 200 in 1656ms
+ GET /api/auth/session 200 in 1099ms
+ GET /api/auth/session 200 in 240ms
+ GET /api/onboarding/status 200 in 255ms
+ GET /api/auth/session 200 in 242ms
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Warranty"."id" FROM "public"."Warranty" WHERE ("public"."Warranty"."userId" = $1 AND "public"."Warranty"."claimStatus" = $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Order"."id", "public"."Order"."userId", "public"."Order"."paymentStatus"::text, "public"."Order"."deliveryStatus"::text, "public"."Order"."trackingStatus"::text, "public"."Order"."installerTrackingId", "public"."Order"."subtotalMinor", "public"."Order"."feesMinor", "public"."Order"."discountMinor", "public"."Order"."totalMinor", "public"."Order"."currency", "public"."Order"."createdAt", "public"."Order"."updatedAt" FROM "public"."Order" WHERE "public"."Order"."userId" = $1 ORDER BY "public"."Order"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."installerId", "public"."Booking"."customerId", "public"."Booking"."orderId", "public"."Booking"."scheduledDate", "public"."Booking"."servicePrice", "public"."Booking"."status"::text, "public"."Booking"."notes", "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE ("public"."Booking"."customerId" = $1 AND "public"."Booking"."status" IN (CAST($2::text AS "public"."BookingStatus"),CAST($3::text AS "public"."BookingStatus"),CAST($4::text AS "public"."BookingStatus"))) ORDER BY "public"."Booking"."scheduledDate" ASC LIMIT $5 OFFSET $6
+ GET /dashboard 200 in 327ms
+prisma:query SELECT "public"."Order"."id", "public"."Order"."userId", "public"."Order"."paymentStatus"::text, "public"."Order"."deliveryStatus"::text, "public"."Order"."trackingStatus"::text, "public"."Order"."installerTrackingId", "public"."Order"."subtotalMinor", "public"."Order"."feesMinor", "public"."Order"."discountMinor", "public"."Order"."totalMinor", "public"."Order"."currency", "public"."Order"."createdAt", "public"."Order"."updatedAt" FROM "public"."Order" WHERE "public"."Order"."userId" = $1 ORDER BY "public"."Order"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Warranty"."id" FROM "public"."Warranty" WHERE ("public"."Warranty"."userId" = $1 AND "public"."Warranty"."claimStatus" = $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Booking"."id", "public"."Booking"."installerId", "public"."Booking"."customerId", "public"."Booking"."orderId", "public"."Booking"."scheduledDate", "public"."Booking"."servicePrice", "public"."Booking"."status"::text, "public"."Booking"."notes", "public"."Booking"."createdAt", "public"."Booking"."updatedAt" FROM "public"."Booking" WHERE ("public"."Booking"."customerId" = $1 AND "public"."Booking"."status" IN (CAST($2::text AS "public"."BookingStatus"),CAST($3::text AS "public"."BookingStatus"),CAST($4::text AS "public"."BookingStatus"))) ORDER BY "public"."Booking"."scheduledDate" ASC LIMIT $5 OFFSET $6
+ GET /dashboard 200 in 298ms
+ GET /api/auth/session 200 in 435ms
+ GET /api/auth/session 200 in 247ms
+ ○ Compiling /products ...
+ ✓ Compiled /products in 11.7s (892 modules)
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+ GET /products 200 in 799ms
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+ GET /products 200 in 13883ms
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+ GET /products 200 in 422ms
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+ GET /products 200 in 184ms
+ ○ Compiling /calculator ...
+ ✓ Compiled /calculator in 4.2s (888 modules)
+ GET /calculator 200 in 4731ms
+ GET /calculator 200 in 175ms
+prisma:query SELECT 1
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+ GET /products 200 in 421ms
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug", "public"."Category"."sortOrder", COALESCE("aggr_selection_0_Product"."_aggr_count_products", 0) AS "_aggr_count_products" FROM "public"."Category" LEFT JOIN (SELECT "public"."Product"."categoryId", COUNT(*) AS "_aggr_count_products" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") GROUP BY "public"."Product"."categoryId") AS "aggr_selection_0_Product" ON ("public"."Category"."id" = "aggr_selection_0_Product"."categoryId") WHERE 1=1 ORDER BY "public"."Category"."sortOrder" ASC OFFSET $2
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") ORDER BY "public"."Product"."createdAt" DESC LIMIT $2 OFFSET $3
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE "public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") OFFSET $2) AS "sub"
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+ GET /products 200 in 382ms
+ GET /api/auth/csrf 200 in 1562ms
+ POST /api/auth/signout 200 in 112ms
+prisma:query SELECT 1
+prisma:query SELECT 1
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."Product"."id" FROM "public"."Product" WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) OFFSET $3) AS "sub"
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."description", "public"."Product"."imageUrl", "public"."Product"."wattage", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."warrantyMonths", "public"."Product"."status"::text, "public"."Product"."createdAt", "public"."Product"."vendorId", "public"."Product"."categoryId", COALESCE("aggr_selection_0_Review"."_aggr_count_reviews", 0) AS "_aggr_count_reviews" FROM "public"."Product" LEFT JOIN (SELECT "public"."Review"."productId", COUNT(*) AS "_aggr_count_reviews" FROM "public"."Review" WHERE 1=1 GROUP BY "public"."Review"."productId") AS "aggr_selection_0_Review" ON ("public"."Product"."id" = "aggr_selection_0_Review"."productId") WHERE ("public"."Product"."status" = CAST($1::text AS "public"."ProductStatus") AND "public"."Product"."stock" > $2) ORDER BY "public"."Product"."createdAt" DESC LIMIT $3 OFFSET $4
+prisma:query SELECT "public"."VendorProfile"."id", "public"."VendorProfile"."businessName" FROM "public"."VendorProfile" WHERE "public"."VendorProfile"."id" IN ($1,$2) OFFSET $3
+prisma:query SELECT "public"."Category"."id", "public"."Category"."name", "public"."Category"."slug" FROM "public"."Category" WHERE "public"."Category"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."Review"."id", "public"."Review"."rating", "public"."Review"."productId" FROM "public"."Review" WHERE "public"."Review"."productId" IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) OFFSET $12
+prisma:query SELECT COUNT(*) AS "_count$_all" FROM (SELECT "public"."InstallerProfile"."id" FROM "public"."InstallerProfile" WHERE 1=1 OFFSET $1) AS "sub"
+prisma:query SELECT "public"."InstallerProfile"."id", "public"."InstallerProfile"."userId", "public"."InstallerProfile"."phone", "public"."InstallerProfile"."licenseNumber", "public"."InstallerProfile"."addressLine1", "public"."InstallerProfile"."addressCity", "public"."InstallerProfile"."addressState", "public"."InstallerProfile"."certifications", "public"."InstallerProfile"."certificationVerified", "public"."InstallerProfile"."addressVerified", "public"."InstallerProfile"."onboardingComplete", "public"."InstallerProfile"."ratings", "public"."InstallerProfile"."completedJobs", "public"."InstallerProfile"."availability", "public"."InstallerProfile"."currentLatitude", "public"."InstallerProfile"."currentLongitude", "public"."InstallerProfile"."serviceRadiusKm", "public"."InstallerProfile"."createdAt", "public"."InstallerProfile"."updatedAt" FROM "public"."InstallerProfile" WHERE 1=1 ORDER BY "public"."InstallerProfile"."ratings" DESC LIMIT $1 OFFSET $2
+prisma:query SELECT "public"."User"."id", "public"."User"."name", "public"."User"."email", "public"."User"."phone", "public"."User"."avatarUrl" FROM "public"."User" WHERE "public"."User"."id" IN ($1,$2) OFFSET $3
+ GET / 200 in 1654ms
+ GET /api/auth/session 200 in 210ms
+ GET /api/auth/session 200 in 141ms
+ GET /login?callbackUrl=%2Fcheckout 200 in 409ms
+ GET /api/auth/providers 200 in 820ms
+ GET /api/auth/csrf 200 in 88ms
+prisma:query SELECT 1
+prisma:query SELECT "public"."User"."id", "public"."User"."role"::text, "public"."User"."email", "public"."User"."phone", "public"."User"."passwordHash", "public"."User"."name", "public"."User"."avatarUrl", "public"."User"."emailVerified", "public"."User"."phoneVerified", "public"."User"."createdAt", "public"."User"."updatedAt" FROM "public"."User" WHERE ("public"."User"."email" = $1 AND 1=1) LIMIT $2 OFFSET $3
+ POST /api/auth/callback/credentials? 200 in 821ms
+ GET /api/auth/session 200 in 101ms
+ GET /api/auth/session 200 in 87ms
+ ○ Compiling /checkout ...
+ ✓ Compiled /checkout in 16.1s (890 modules)
+ GET /api/auth/session 200 in 21711ms
+ GET /checkout 200 in 23109ms
+ GET /checkout 200 in 407ms
+ ○ Compiling /api/orders ...
+ ✓ Compiled /api/orders in 5.7s (895 modules)
+prisma:query SELECT 1
+prisma:query SELECT "public"."Product"."id", "public"."Product"."name", "public"."Product"."priceMinor", "public"."Product"."currency", "public"."Product"."stock", "public"."Product"."wattage", "public"."Product"."vendorId", "public"."Product"."categoryId" FROM "public"."Product" WHERE ("public"."Product"."id" IN ($1,$2,$3,$4) AND "public"."Product"."status" = CAST($5::text AS "public"."ProductStatus")) OFFSET $6
+ POST /api/orders 400 in 6437ms
+ GET /api/auth/session 200 in 522ms
+ GET /api/auth/session 200 in 257ms
